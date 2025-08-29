@@ -1,0 +1,4 @@
+#+TITLEL: bumbones
+
+A very poor http server made in rust crateless.
+I guess I was doing this for a bit to understand http servers a bit more
